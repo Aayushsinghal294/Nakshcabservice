@@ -1,0 +1,184 @@
+
+.taxibg{
+  display:block;
+  width:100%;
+  max-height:60vh;
+  height:auto;
+  object-fit:cover;
+  margin:0;
+}
+
+/* HERO — use centered, flow layout instead of absolute offsets */
+#hero11{
+  position:relative;
+  padding:48px 16px;
+  text-align:center;
+  background:transparent;
+}
+#hero11 h2{
+  font-family: "Kanit", sans-serif;
+  font-size: clamp(1.6rem, 6vw, 3.2rem);
+  font-weight:700;
+  margin:0 0 10px;
+  color: #000;
+  letter-spacing:0.5px;
+}
+#hero11 p{
+  font-family: "Kanit", sans-serif;
+  font-size: clamp(0.95rem, 3.2vw, 1.4rem);
+  font-weight:600;
+  margin:0;
+  color: #f1c400;
+}
+
+/* PACKAGES container */
+#packages-1{
+  text-align:center;
+  background-color:#000;
+  padding:28px 12px 48px;
+  box-sizing:border-box;
+}
+
+/* Wrap for package cards */
+#packages-1 .pp1{
+  max-width:1200px;
+  margin:18px auto;
+  display:grid;
+  grid-template-columns: 1fr;
+  gap:18px;
+  padding:18px;
+  box-sizing:border-box;
+  background:transparent;
+  border-radius:12px;
+}
+
+/* Single package card */
+#packages-1 .p2{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  align-items:center;
+  padding:16px;
+  border-radius:16px;
+  background: #fffdf0;
+  border:1px solid rgba(177,177,173,0.35);
+  box-shadow: 0 8px 26px rgba(0,0,0,0.04);
+  margin:0 auto;
+  width:100%;
+  box-sizing:border-box;
+}
+
+/* image area */
+#packages-1 .shop1{
+  width:100%;
+  max-width:520px;
+  display:flex;
+  justify-content:center;
+}
+#packages-1 .shop1 img{
+  width:100%;
+  height:auto;
+  max-height:32vh;
+  object-fit:cover;
+  border-radius:12px;
+  display:block;
+}
+
+/* description */
+.desi{
+  width:100%;
+  max-width:680px;
+  text-align:left;
+  padding:6px 8px;
+  box-sizing:border-box;
+}
+.desi h5{
+  margin:6px 0;
+  font-size:1.25rem;
+  font-weight:800;
+  color:#240e41;
+}
+.star1{ display:flex; gap:6px; align-items:center; margin:6px 0; }
+.star1 img{ width:18px; height:18px; }
+
+/* details list */
+#packages-1 .p2 .desi ul{
+  list-style:none;
+  padding:10px;
+  margin:10px 0 0;
+  border-radius:10px;
+  background:rgba(0,0,0,0.03);
+}
+#packages-1 .p2 .desi p{
+  margin:6px 0;
+  color:#6f6f6f;
+  font-weight:500;
+}
+
+/* layout adjustments for left/right image + text on wider screens */
+@media(min-width:720px){
+  #packages-1 .pp1{
+    grid-template-columns: repeat(2, 1fr);
+    gap:22px;
+  }
+  #packages-1 .p2{
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    padding:18px;
+  }
+  #packages-1 .shop1{
+    flex:0 0 44%;
+    max-width:44%;
+    padding-right:12px;
+  }
+  .desi{ flex:1; padding-left:12px; text-align:left; }
+}
+
+/* larger screens: three columns */
+@media(min-width:1024px){
+  #packages-1 .pp1{
+    grid-template-columns: repeat(3, 1fr);
+    gap:28px;
+  }
+  #packages-1 .p2{ padding:20px; }
+}
+
+/* small-screen fine tuning */
+@media(max-width:479px){
+  #hero11{ padding:28px 12px; }
+  #hero11 h2{ font-size: clamp(1.4rem, 8vw, 2.4rem); }
+  #hero11 p{ font-size: clamp(0.85rem, 4.5vw, 1.1rem); }
+
+  .taxibg{ max-height:48vh; }
+
+  #packages-1 .p2{
+    padding:14px;
+    gap:10px;
+  }
+  #packages-1 .shop1 img{ max-height:26vh; border-radius:10px; }
+  .desi h5{ font-size:1.05rem; }
+  #packages-1 .p2 .desi ul{ padding:8px; }
+}
+
+/* small visual tweaks */
+#fee{
+  padding:18px 0;
+  font-family:"Kanit",sans-serif;
+  font-size: clamp(1.6rem, 6vw, 2.6rem);
+  font-weight:700;
+  color:#fff;
+}
+#fee span{ color: #ffd600; }
+
+/* id-based image sizing fallback (keeps previous sizes but responsive) */
+#bhopal, #maheshwar, #mandav, #omkareshwar, .ujjain, #baglamukhi{
+  width:100%;
+  max-width:520px;
+  height:auto;
+  border-radius:12px;
+  object-fit:cover;
+}
+
+/* Accessibility focus */
+a:focus, button:focus, input:focus{ outline:3px solid rgba(255,196,0,0.12); outline-offset:3px; border-radius:6px; }
